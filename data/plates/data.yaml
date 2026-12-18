@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['IndianNumberPlate']
+
+roboflow:
+  workspace: first-project-15f83
+  project: indian-number-plate-bhwkm
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/first-project-15f83/indian-number-plate-bhwkm/dataset/1

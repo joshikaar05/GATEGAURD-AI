@@ -1,0 +1,36 @@
+{
+  "samples": 3,
+  "character_accuracy": 0.7931034482758621,
+  "exact_accuracy": 0.0,
+  "cer": 0.20689655172413793,
+  "dataset_note": "Evaluated on 3 labelled plate crop(s) from data/ocr/labels.csv. Small sample size and cropped plate artifacts (borders, rivets, low resolution) limit statistical generalization; raw OCR outputs are reported without rule-based rewriting.",
+  "predictions": [
+    {
+      "image": "plate1.jpg",
+      "actual": "MH14EH7958",
+      "predicted": "HH14EH79581",
+      "raw_ocr": "HH14EH79581",
+      "confidence": 0.6146,
+      "exact_match": false,
+      "char_accuracy": 0.8
+    },
+    {
+      "image": "plate2.jpg",
+      "actual": "TN74AH1413",
+      "predicted": "INZLAH1413",
+      "raw_ocr": "INZLAH1413",
+      "confidence": 0.662,
+      "exact_match": false,
+      "char_accuracy": 0.7
+    },
+    {
+      "image": "plate3.jpg",
+      "actual": "TN19Q0835",
+      "predicted": "IN19Q0835",
+      "raw_ocr": "IN19Q0835",
+      "confidence": 0.9931,
+      "exact_match": false,
+      "char_accuracy": 0.8889
+    }
+  ]
+}
